@@ -31,7 +31,7 @@ Where:
 
 - P = Principal loan amount
 - R = Monthly interest rate
-- N = Loan tenure in months
+- N = Loan period in months
 
 For zero interest:
 
